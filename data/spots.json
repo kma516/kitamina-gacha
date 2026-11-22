@@ -10,8 +10,7 @@
   "priceLevel": 3,
   "priceText": "2,000円〜",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/node/10600568774",
-  "website": "http://bigtwin-diner.com/"
+  "osmUrl": "https://www.openstreetmap.org/node/10600568774"
  },
  {
   "id": "osm:node/10600587825",
@@ -632,8 +631,7 @@
   "priceLevel": 3,
   "priceText": "2,000円〜",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/node/1287005536",
-  "website": "http://www.nmb48.com"
+  "osmUrl": "https://www.openstreetmap.org/node/1287005536"
  },
  {
   "id": "osm:node/12981867339",
@@ -923,8 +921,7 @@
   "priceLevel": 1,
   "priceText": "1人 500〜1,500円/時間",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/node/13521493682",
-  "website": "http://big-echo.jp/?p=5213"
+  "osmUrl": "https://www.openstreetmap.org/node/13521493682"
  },
  {
   "id": "osm:node/13622819017",
@@ -987,8 +984,8 @@
   "name": "宝島 24",
   "genre": "manga_cafe",
   "area": "minami",
-  "lat": 34.666008,
-  "lon": 135.502977,
+  "lat": 34.665995,
+  "lon": 135.503004,
   "indoor": true,
   "priceLevel": 1,
   "priceText": "3時間パック 1,000円前後",
@@ -1338,6 +1335,33 @@
   "osmUrl": "https://www.openstreetmap.org/node/14379713999"
  },
  {
+  "id": "osm:node/14395915898",
+  "name": "波屋書房",
+  "genre": "books",
+  "area": "minami",
+  "lat": 34.665462,
+  "lon": 135.502914,
+  "indoor": true,
+  "priceLevel": 0,
+  "priceText": "見るだけ無料",
+  "priceSource": "genre",
+  "osmUrl": "https://www.openstreetmap.org/node/14395915898"
+ },
+ {
+  "id": "osm:node/14400327275",
+  "name": "InternetCafe POPEYE TAIYUJI",
+  "genre": "manga_cafe",
+  "area": "kita",
+  "lat": 34.702045,
+  "lon": 135.503163,
+  "indoor": true,
+  "priceLevel": 1,
+  "priceText": "3時間パック 1,000円前後",
+  "priceSource": "genre",
+  "osmUrl": "https://www.openstreetmap.org/node/14400327275",
+  "website": "https://www.mediacafe.jp/company/shop/taiyuji.html"
+ },
+ {
   "id": "osm:node/1739916839",
   "name": "なんばHatch",
   "genre": "theatre",
@@ -1375,8 +1399,7 @@
   "priceLevel": 0,
   "priceText": "見るだけ無料",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/node/1740960511",
-  "website": "http://www.honto.jp"
+  "osmUrl": "https://www.openstreetmap.org/node/1740960511"
  },
  {
   "id": "osm:node/1740967876",
@@ -1428,8 +1451,7 @@
   "priceLevel": 0,
   "priceText": "見るだけ無料",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/node/2293447261",
-  "website": "http://www.k-books.co.jp/company/shop/namba-1.html"
+  "osmUrl": "https://www.openstreetmap.org/node/2293447261"
  },
  {
   "id": "osm:node/2293447277",
@@ -1495,8 +1517,7 @@
   "priceLevel": 0,
   "priceText": "見るだけ無料",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/node/2293447314",
-  "website": "http://www.geestore.com/geenet/geestore/osaka"
+  "osmUrl": "https://www.openstreetmap.org/node/2293447314"
  },
  {
   "id": "osm:node/2293447318",
@@ -1749,8 +1770,7 @@
   "priceLevel": 2,
   "priceText": "当日券 2,000〜4,000円",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/node/2713506232",
-  "website": "http://www.shan-gri-la.jp/"
+  "osmUrl": "https://www.openstreetmap.org/node/2713506232"
  },
  {
   "id": "osm:node/2769375441",
@@ -1776,8 +1796,7 @@
   "priceLevel": 0,
   "priceText": "見るだけ無料",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/node/2940750599",
-  "website": "http://www.nakaoshoten.jp/"
+  "osmUrl": "https://www.openstreetmap.org/node/2940750599"
  },
  {
   "id": "osm:node/3153995764",
@@ -1790,8 +1809,7 @@
   "priceLevel": 3,
   "priceText": "2,000円〜",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/node/3153995764",
-  "website": "http://www.nakazakichohall.com/"
+  "osmUrl": "https://www.openstreetmap.org/node/3153995764"
  },
  {
   "id": "osm:node/3188150988",
@@ -1858,8 +1876,7 @@
   "priceLevel": 1,
   "priceText": "無料〜1,500円",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/node/3953009758",
-  "website": "http://www.gallerysasaki.com/"
+  "osmUrl": "https://www.openstreetmap.org/node/3953009758"
  },
  {
   "id": "osm:node/4071775808",
@@ -1965,8 +1982,7 @@
   "priceLevel": 3,
   "priceText": "2,000円〜",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/node/447585568",
-  "website": "http://www.yoshimoto.co.jp/ngk/"
+  "osmUrl": "https://www.openstreetmap.org/node/447585568"
  },
  {
   "id": "osm:node/4586417789",
@@ -2694,8 +2710,7 @@
   "priceLevel": 0,
   "priceText": "見るだけ無料",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/node/5896264387",
-  "website": "http://www.shonenjump.com/j/jumpshop/store.html"
+  "osmUrl": "https://www.openstreetmap.org/node/5896264387"
  },
  {
   "id": "osm:node/5896269887",
@@ -2708,8 +2723,7 @@
   "priceLevel": 0,
   "priceText": "見るだけ無料",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/node/5896269887",
-  "website": "http://www.shonenjump.com/j/jumpshop/store.html"
+  "osmUrl": "https://www.openstreetmap.org/node/5896269887"
  },
  {
   "id": "osm:node/5918611051",
@@ -2750,8 +2764,7 @@
   "priceLevel": 0,
   "priceText": "見るだけ無料",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/node/5924078208",
-  "website": "http://www.cospa.com/special/shoplist/list/osaka.html#annex"
+  "osmUrl": "https://www.openstreetmap.org/node/5924078208"
  },
  {
   "id": "osm:node/5989831020",
@@ -2816,8 +2829,7 @@
   "priceLevel": 3,
   "priceText": "2,000円〜",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/node/6072736725",
-  "website": "http://movefactory.cocolog-nifty.com/"
+  "osmUrl": "https://www.openstreetmap.org/node/6072736725"
  },
  {
   "id": "osm:node/6177891981",
@@ -3521,7 +3533,7 @@
   "name": "花野・新・里山",
   "genre": "park",
   "area": "kita",
-  "lat": 34.705967,
+  "lat": 34.705966,
   "lon": 135.490125,
   "indoor": false,
   "priceLevel": 0,
@@ -3726,8 +3738,7 @@
   "priceLevel": 1,
   "priceText": "銭湯 520円前後",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/way/178481620",
-  "website": "http://www.taiheinoyu.jp/mysite13/indexn.html"
+  "osmUrl": "https://www.openstreetmap.org/way/178481620"
  },
  {
   "id": "osm:way/178958707",
@@ -3883,8 +3894,7 @@
   "priceLevel": 1,
   "priceText": "無料〜1,500円",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/way/222632015",
-  "website": "http://www.kamigata.jp/"
+  "osmUrl": "https://www.openstreetmap.org/way/222632015"
  },
  {
   "id": "osm:way/222711555",
@@ -4111,6 +4121,19 @@
   "priceText": "無料",
   "priceSource": "genre",
   "osmUrl": "https://www.openstreetmap.org/way/370202109"
+ },
+ {
+  "id": "osm:way/385292810",
+  "name": "うめきたの森",
+  "genre": "park",
+  "area": "kita",
+  "lat": 34.705112,
+  "lon": 135.492461,
+  "indoor": false,
+  "priceLevel": 0,
+  "priceText": "無料",
+  "priceSource": "genre",
+  "osmUrl": "https://www.openstreetmap.org/way/385292810"
  },
  {
   "id": "osm:way/438189049",
