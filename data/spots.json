@@ -488,6 +488,19 @@
   "osmUrl": "https://www.openstreetmap.org/node/12280356554"
  },
  {
+  "id": "osm:node/12287788426",
+  "name": "モーリーファンタジー",
+  "genre": "arcade",
+  "area": "kita",
+  "lat": 34.704709,
+  "lon": 135.496551,
+  "indoor": true,
+  "priceLevel": 1,
+  "priceText": "〜1,000円",
+  "priceSource": "genre",
+  "osmUrl": "https://www.openstreetmap.org/node/12287788426"
+ },
+ {
   "id": "osm:node/12366983201",
   "name": "Namba Parks Light Waterfall",
   "genre": "spot",
@@ -1360,6 +1373,20 @@
   "priceSource": "genre",
   "osmUrl": "https://www.openstreetmap.org/node/14400327275",
   "website": "https://www.mediacafe.jp/company/shop/taiyuji.html"
+ },
+ {
+  "id": "osm:node/14425655648",
+  "name": "インターネットカフェポパイなんば本店",
+  "genre": "manga_cafe",
+  "area": "minami",
+  "lat": 34.663054,
+  "lon": 135.50351,
+  "indoor": true,
+  "priceLevel": 1,
+  "priceText": "3時間パック 1,000円前後",
+  "priceSource": "genre",
+  "osmUrl": "https://www.openstreetmap.org/node/14425655648",
+  "website": "https://www.mediacafe.jp/company/shop/nambahonten.html"
  },
  {
   "id": "osm:node/1739916839",
@@ -3547,7 +3574,7 @@
   "genre": "park",
   "area": "kita",
   "lat": 34.703488,
-  "lon": 135.487921,
+  "lon": 135.487919,
   "indoor": false,
   "priceLevel": 0,
   "priceText": "無料",
@@ -3816,7 +3843,8 @@
   "priceLevel": 1,
   "priceText": "3時間パック 1,000円前後",
   "priceSource": "genre",
-  "osmUrl": "https://www.openstreetmap.org/way/220090033"
+  "osmUrl": "https://www.openstreetmap.org/way/220090033",
+  "website": "https://www.mediacafe.jp/company/shop/nambahonten.html"
  },
  {
   "id": "osm:way/220185535",
