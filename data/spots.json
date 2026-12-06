@@ -1389,6 +1389,20 @@
   "website": "https://www.mediacafe.jp/company/shop/nambahonten.html"
  },
  {
+  "id": "osm:node/14456885200",
+  "name": "心斎橋VARON",
+  "genre": "theatre",
+  "area": "minami",
+  "lat": 34.675401,
+  "lon": 135.499664,
+  "indoor": true,
+  "priceLevel": 3,
+  "priceText": "2,000円〜",
+  "priceSource": "genre",
+  "osmUrl": "https://www.openstreetmap.org/node/14456885200",
+  "website": "https://osaka-varon.jp/"
+ },
+ {
   "id": "osm:node/1739916839",
   "name": "なんばHatch",
   "genre": "theatre",
