@@ -1403,6 +1403,32 @@
   "website": "https://osaka-varon.jp/"
  },
  {
+  "id": "osm:node/14522432024",
+  "name": "The Lab.",
+  "genre": "museum",
+  "area": "kita",
+  "lat": 34.705952,
+  "lon": 135.494147,
+  "indoor": true,
+  "priceLevel": 1,
+  "priceText": "無料〜1,500円",
+  "priceSource": "genre",
+  "osmUrl": "https://www.openstreetmap.org/node/14522432024"
+ },
+ {
+  "id": "osm:node/14522432031",
+  "name": "fuha: OSAKA",
+  "genre": "museum",
+  "area": "kita",
+  "lat": 34.70528,
+  "lon": 135.494774,
+  "indoor": true,
+  "priceLevel": 1,
+  "priceText": "無料〜1,500円",
+  "priceSource": "genre",
+  "osmUrl": "https://www.openstreetmap.org/node/14522432031"
+ },
+ {
   "id": "osm:node/1739916839",
   "name": "なんばHatch",
   "genre": "theatre",
@@ -3730,13 +3756,13 @@
  {
   "id": "osm:way/174740756",
   "name": "大阪松竹座",
-  "genre": "theatre",
+  "genre": "spot",
   "area": "minami",
   "lat": 34.668423,
   "lon": 135.500912,
-  "indoor": true,
-  "priceLevel": 3,
-  "priceText": "2,000円〜",
+  "indoor": false,
+  "priceLevel": 0,
+  "priceText": "無料〜（展望台は有料あり）",
   "priceSource": "genre",
   "osmUrl": "https://www.openstreetmap.org/way/174740756",
   "website": "https://www.shochiku.co.jp/play/shochikuza/"
@@ -3766,7 +3792,7 @@
   "priceText": "2,000円〜",
   "priceSource": "genre",
   "osmUrl": "https://www.openstreetmap.org/way/178481588",
-  "website": "https://www.ntj.jac.go.jp/en/theatre/bunraku/"
+  "website": "https://www.ntj.jac.go.jp/bunraku/"
  },
  {
   "id": "osm:way/178481620",
